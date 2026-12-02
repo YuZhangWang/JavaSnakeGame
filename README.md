@@ -30,7 +30,7 @@
 | 原始目录 | `Java/06SnakeGame` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaSnakeGame`](https://github.com/YuZhangWang/JavaSnakeGame) |
-| 配套博客 | [Snake Game](https://yuzhang.wang/project-java-snake-game/) |
+| 配套博客 | [Snake Game](https://yuzhang.wang/280-java-snake-game/) |
 
 ## 目录结构
 
@@ -140,7 +140,7 @@ public class Food
 
 ## 相关文章
 
-- 博客文章：[Snake Game](https://yuzhang.wang/project-java-snake-game/)
+- 博客文章：[Snake Game](https://yuzhang.wang/280-java-snake-game/)
 - GitHub 仓库：[JavaSnakeGame](https://github.com/YuZhangWang/JavaSnakeGame)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
